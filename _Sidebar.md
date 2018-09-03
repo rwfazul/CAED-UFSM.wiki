@@ -1,1 +1,1 @@
-Wiki ÂnimaUFSM
+Wiki CAED-UFSM
