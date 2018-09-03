@@ -4,7 +4,7 @@ O Núcleo de Apoio à Aprendizagem faz parte da **Coordenadoria de Ações Educa
 
 ***
 
-#$ Qual o objetivo do Núcleo?
+## Qual o objetivo do Núcleo?
 
 Orientar e assistir a comunidade universitária por meio de uma abordagem interdisciplinar de promoção, potencialização, qualificação e ressignificação dos processos de ensino e aprendizagem. Sua atuação se dá por meio de atendimentos em sessões individuais destinadas aos alunos da UFSM, nas quais são disponibilizados serviços como orientação profissional, avaliação e acompanhamento psicológico e psicopedagógico, além de atendimento educacional especializado.
 
