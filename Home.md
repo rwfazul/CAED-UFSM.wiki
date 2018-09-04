@@ -1,6 +1,6 @@
 ## O que é o Núcleo de Apoio à Aprendizagem?
 
-O Núcleo de Apoio à Aprendizagem faz parte da **Coordenadoria de Ações Educacionais** (CAED) da UFSM, que atua em parceria com o Ânima - Núcleo de Apoio à Aprendizagem na Educação, realizando atendimento aos estudantes da UFSM.
+O Núcleo de Apoio à Aprendizagem faz parte da **Coordenadoria de Ações Educacionais** (CAED) da UFSM, que atua através de atendimentos aos estudantes da UFSM.
 
 ***
 
